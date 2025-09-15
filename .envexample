@@ -1,0 +1,7 @@
+CONNECT_CMD="/usr/local/bin/mcrcon"
+CONNECT_CMD_ARGS="-H [HOST] -p [PASSWORD] -t"
+
+POWERON_CMD="wakeonlan [HWADDRESS]:
+SHUTDOWN_CMD="sshpass -p [PASSWORD] ssh [USERNAME]@[HOST] -f 'Shutdown /s'"
+START_CMD="sshpass -p [PASSWORD] ssh [USERNAME]@[HOST] -f 'D: && cd [DIRECTORY] && java -Xmx4G -jar server.jar nogui'"
+STOP_CMD="echo 'stop' | mcrcon -H [HOST] -p [PASSWORD]"

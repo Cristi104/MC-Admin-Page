@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CLI in Browser</title>
+  <link rel="stylesheet" href="./output.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/xterm/css/xterm.css" />
+  <style>
+    #terminal { height: 100vh; width: 100vw; }
+  </style>
+</head>
+<body class="bg-slate-950">
+  <div class="flex flex-col bg-slate-950 w-screen text-gray-300 max-w-[720px] m-auto">
+    <div class="m-auto flex">
+      <button id="poweron" class="bg-slate-700 rounded-md p-2 hover:bg-slate-800 m-1">PowerOn</button>
+      <button id="start" class="bg-slate-700 rounded-md p-2 hover:bg-slate-800 m-1">Start</button>
+      <button id="connect" class="bg-slate-700 rounded-md p-2 hover:bg-slate-800 mr-auto">Connect</button>
+      <button id="stop" class="bg-slate-700 rounded-md p-2 hover:bg-slate-800 m-1">Stop</button>
+      <button id="shutdown" class="bg-slate-700 rounded-md p-2 hover:bg-slate-800 m-1">Shutdown</button>
+    </div>
+    <div class="m-auto">
+      <div id="terminal" class="max-w-[720px] overflow-hidden"></div>
+      <script src="https://cdn.jsdelivr.net/npm/xterm/lib/xterm.js"></script>
+      <script src="./script.js"></script>
+    </div>
+  </div>
+</body>
+</html>

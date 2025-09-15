@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.xterm-viewport {
+  overflow-y: hidden !important;
+}
+
+.xterm-screen {
+  width: 100% !important;
+}
